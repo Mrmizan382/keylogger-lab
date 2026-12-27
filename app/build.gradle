@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.lab.keylogger'
+    namespace 'com.ujicoba'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.lab.keylogger"
+        applicationId "com.ujicoba"
         minSdk 24
         targetSdk 34
         versionCode 1

