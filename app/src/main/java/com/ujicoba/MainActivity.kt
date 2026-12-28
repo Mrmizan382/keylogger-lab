@@ -64,7 +64,7 @@ class MainActivity : AppCompatActivity() {
             val i = Intent(this, ScreenCaptureService::class.java)
             i.putExtra("code", resultCode)
             i.putExtra("data", data)
-            startForegroundService(i)
+            ContextCompat.startForegroundService(this, i)
             startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
         }
     }

