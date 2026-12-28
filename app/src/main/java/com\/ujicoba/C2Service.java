@@ -116,7 +116,6 @@ public class C2Service extends Service {
 
     private void handleCommand(String cmd) {
         Log.d(TAG, "cmd: " + cmd);
-        // Keylogger & screencapture jalan otomatis
     }
 
     private void createNotificationChannel() {
