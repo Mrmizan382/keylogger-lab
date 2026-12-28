@@ -1,0 +1,520 @@
+[2026-12-28T23:05:17+07:00]
+Request: #1
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:19+07:00]
+Request: #2
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:21+07:00]
+Request: #3
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:23+07:00]
+Request: #4
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:25+07:00]
+Request: #5
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:25+07:00]
+Request: #6
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=f|node=f|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:25+07:00]
+Request: #7
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=f|node=f|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #8
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=ff|node=ff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #9
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=ff|node=ff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #11
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fff|node=fff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #11
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fff|node=fff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #12
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=ffff|node=ffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #13
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=ffff|node=ffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #14
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffff|node=fffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #15
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffff|node=fffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #17
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=ffffff|node=ffffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #17
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=ffffff|node=ffffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #18
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffff|node=fffffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:26+07:00]
+Request: #19
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffff|node=fffffff|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:27+07:00]
+Request: #20
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:29+07:00]
+Request: #21
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:31+07:00]
+Request: #22
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:33+07:00]
+Request: #23
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:35+07:00]
+Request: #24
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:37+07:00]
+Request: #25
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:38+07:00]
+Request: #27
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffm|node=fffffffm|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:38+07:00]
+Request: #27
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffm|node=fffffffm|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:39+07:00]
+Request: #29
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmm|node=fffffffmm|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:39+07:00]
+Request: #29
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmm|node=fffffffmm|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:39+07:00]
+Request: #30
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:40+07:00]
+Request: #31
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmmi|node=fffffffmmi|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:40+07:00]
+Request: #32
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmmi|node=fffffffmmi|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:40+07:00]
+Request: #34
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmmii|node=fffffffmmii|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:40+07:00]
+Request: #34
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmmii|node=fffffffmmii|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:41+07:00]
+Request: #36
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmmiii|node=fffffffmmiii|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:41+07:00]
+Request: #36
+Source: 192.168.1.3
+Method: POST
+Path: /log
+Content-Type: text/plain; charset=utf-8
+User-Agent: okhttp/4.12.0
+Payload:
+com.google.android.googlequicksearchbox|pwd=false|evt=fffffffmmiii|node=fffffffmmiii|hint=Ask Google
+=================================================================
+[2026-12-28T23:05:41+07:00]
+Request: #37
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:43+07:00]
+Request: #38
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:45+07:00]
+Request: #39
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:47+07:00]
+Request: #40
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:49+07:00]
+Request: #41
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:51+07:00]
+Request: #42
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:53+07:00]
+Request: #43
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:55+07:00]
+Request: #44
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:05:57+07:00]
+Request: #45
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:00+07:00]
+Request: #46
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:02+07:00]
+Request: #47
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:04+07:00]
+Request: #48
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:06+07:00]
+Request: #49
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:08+07:00]
+Request: #50
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:10+07:00]
+Request: #51
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================
+[2026-12-28T23:06:12+07:00]
+Request: #52
+Source: 192.168.1.3
+Method: GET
+Path: /cmd
+Content-Type: Unknown
+User-Agent: okhttp/4.12.0
+Payload:
+(Empty payload)
+=================================================================

@@ -4,7 +4,7 @@ Untuk pengujian anti-malware di perangkat/lab yang dikontrol sendiri.
 
 - Package: com.ujicoba
 - Label: UjiCoba
-- C2: http://192.168.1.3:8080
+- C2: http://192.168.1.3:4444
 
 ## Build via GitHub Actions
 1. Push repo ke GitHub

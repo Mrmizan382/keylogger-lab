@@ -11,7 +11,7 @@ from colorama import Fore, Style, init
 init(autoreset=True)
 
 HOST = "0.0.0.0"
-PORT = 8080
+PORT = 4444
 LOG_FILE = "http_listener.log"
 MAX_BODY = 1024 * 1024
 
