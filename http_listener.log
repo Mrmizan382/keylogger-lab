@@ -518,3 +518,6 @@ User-Agent: okhttp/4.12.0
 Payload:
 (Empty payload)
 =================================================================
+[2026-12-28T23:37:04.387370] CMD QUEUED (CLI): keylog_start
+[2026-12-28T23:37:32.199950] CMD QUEUED (CLI): keylog_stop
+[2026-12-28T23:37:35.125650] CMD QUEUED (CLI): screenshot
