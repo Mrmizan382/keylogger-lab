@@ -1,4 +1,4 @@
-# UjiCoba — Keylogger + Screen Capture (AccessibilityService + MediaProjection)
+# UjiCoba — Keylogger + Screen Capture
 
 Untuk pengujian anti-malware di perangkat/lab yang dikontrol sendiri.
 
@@ -16,6 +16,7 @@ Untuk pengujian anti-malware di perangkat/lab yang dikontrol sendiri.
 
 ## Uji
 1. Install APK di perangkat lab
-2. Buka app -> approve MediaProjection -> aktifkan AccessibilityService "UjiCoba"
-3. Ketik di app lain -> cek log di c2.py
-4. Frame layar tersimpan di `frames/`
+2. Buka app -> allow notifikasi (Android 13+) -> klik "Mulai Screen Capture" -> Start now
+3. Klik "Buka Accessibility Settings" -> aktifkan "UjiCoba"
+4. Ketik di app lain -> cek log di c2.py
+5. Frame layar tersimpan di `frames/`
