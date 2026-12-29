@@ -18,6 +18,7 @@ import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
 import android.util.DisplayMetrics
+import android.util.Log
 import android.view.WindowManager
 import java.io.ByteArrayOutputStream
 import java.util.concurrent.atomic.AtomicBoolean
@@ -29,6 +30,7 @@ class ScreenCaptureService : Service() {
         const val ACTION_STOP_STREAM = "com.ujicoba.ACTION_STOP_STREAM"
         @Volatile var isRunning = false
         @Volatile var streamMode = false
+        private const val TAG = "UjiCobaCapture"
     }
 
     private var projection: MediaProjection? = null
@@ -42,18 +44,22 @@ class ScreenCaptureService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         startForeground(1, buildNotification())
+        Log.d(TAG, "onStartCommand action=${intent?.action}")
 
         val action = intent?.action
         if (action == ACTION_STOP_STREAM) {
             streamMode = false
+            Log.d(TAG, "Stream stopped")
             return START_STICKY
         }
         if (action == ACTION_START_STREAM) {
             streamMode = true
             if (projection == null) initProjection(intent)
+            Log.d(TAG, "Stream started (projection=${projection != null})")
             return START_STICKY
         }
         if (action == ACTION_SCREENSHOT_ONCE) {
+            Log.d(TAG, "captureOnce requested (projection=${projection != null}, reader=${imageReader != null})")
             captureOnce()
             return START_STICKY
         }
@@ -67,16 +73,19 @@ class ScreenCaptureService : Service() {
         val resultCode = intent?.getIntExtra("code", 0) ?: 0
         val data: Intent? = intent?.getParcelableExtra("data")
         if (data == null) {
+            Log.w(TAG, "initProjection: data is null, stopSelf")
             stopSelf(); return
         }
         val mpm = getSystemService(Context.MEDIA_PROJECTION_SERVICE) as MediaProjectionManager
         try {
             projection = mpm.getMediaProjection(resultCode, data)
         } catch (e: Exception) {
+            Log.e(TAG, "getMediaProjection failed", e)
             stopSelf(); return
         }
         projection?.registerCallback(object : MediaProjection.Callback() {
             override fun onStop() {
+                Log.d(TAG, "MediaProjection stopped by system")
                 stopped.set(true); stopSelf()
             }
         }, handler)
@@ -95,9 +104,14 @@ class ScreenCaptureService : Service() {
             DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR,
             imageReader!!.surface, null, handler
         )
+        Log.d(TAG, "VirtualDisplay created ${width}x${height} dpi=$dpi")
 
         imageReader!!.setOnImageAvailableListener({ reader ->
-            if (stopped.get() || !streamMode) {
+            if (stopped.get()) {
+                try { reader.acquireLatestImage()?.close() } catch (_: Exception) {}
+                return@setOnImageAvailableListener
+            }
+            if (!streamMode) {
                 try { reader.acquireLatestImage()?.close() } catch (_: Exception) {}
                 return@setOnImageAvailableListener
             }
@@ -105,6 +119,7 @@ class ScreenCaptureService : Service() {
             try {
                 sendImage(image)
             } catch (e: Exception) {
+                Log.e(TAG, "sendImage error", e)
             } finally {
                 image.close()
             }
@@ -126,18 +141,26 @@ class ScreenCaptureService : Service() {
         ExfilClient.sendFrame(baos.toByteArray())
         bitmap.recycle()
         cropped.recycle()
+        Log.d(TAG, "Frame sent: ${baos.size()} bytes")
     }
 
     private fun captureOnce() {
-        if (projection == null) return
+        if (projection == null || imageReader == null) {
+            Log.w(TAG, "captureOnce: projection or reader not ready")
+            return
+        }
         try {
-            val image = imageReader?.acquireLatestImage() ?: return
+            val image = imageReader?.acquireLatestImage() ?: run {
+                Log.w(TAG, "captureOnce: acquireLatestImage returned null")
+                return
+            }
             try {
                 sendImage(image)
             } finally {
                 image.close()
             }
         } catch (e: Exception) {
+            Log.e(TAG, "captureOnce error", e)
         }
     }
 
@@ -165,6 +188,7 @@ class ScreenCaptureService : Service() {
     }
 
     override fun onDestroy() {
+        Log.d(TAG, "onDestroy")
         stopped.set(true)
         isRunning = false
         streamMode = false

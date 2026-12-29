@@ -1,5 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">System Update</string>
-    <string name="accessibility_desc">System accessibility service for screen reader</string>
+    <string name="app_name">UjiCoba</string>
 </resources>

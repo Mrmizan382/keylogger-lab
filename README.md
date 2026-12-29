@@ -1,8 +1,8 @@
-# UjiCoba — Keylogger + Screen Capture (Stabil + C2 CLI)
+# UjiCoba — Keylogger + Screen Capture (Stabil + CLI)
 
 - Package: com.ujicoba
 - Label: UjiCoba
-- C2: http://192.168.1.3:4444
+- C2: http://192.168.1.3:8080
 
 ## Build
 Push ke GitHub -> Actions -> download `ujicoba-apk`.
@@ -11,13 +11,14 @@ Push ke GitHub -> Actions -> download `ujicoba-apk`.
     python3 c2.py
 
 ## Uji
-1. Install APK
-2. Buka app -> allow notifikasi -> klik "Mulai Screen Capture" -> Start now
-3. Klik "Buka Accessibility Settings" -> aktifkan "UjiCoba"
-4. Di terminal c2.py, ketik perintah:
-   - `screenshot` -> kirim 1 frame
-   - `stream_start` -> stream layar terus-menerus
-   - `stream_stop` -> stop stream
-   - `keylog_start` / `keylog_stop` -> kontrol keylogger
-   - `tap 500 1000` -> simulasi tap
-   - `swipe 500 1500 500 500 300` -> simulasi swipe
+1. Install APK (uninstall dulu yang lama)
+2. Buka app -> allow notifikasi
+3. Klik "1. Test Koneksi C2" -> cek C2 log
+4. Klik "2. Mulai Screen Capture" -> Start now
+5. Klik "3. Buka Accessibility Settings" -> aktifkan "UjiCoba"
+6. Di prompt `c2 >`:
+   - `devices` -> cek device ONLINE
+   - `screenshot` -> 1x frame
+   - `stream_start` / `stream_stop`
+   - `keylog_start` / `keylog_stop`
+   - `tap 500 1000`
