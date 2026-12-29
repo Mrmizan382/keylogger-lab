@@ -1,4 +1,4 @@
-# UjiCoba — Keylogger + Screen Capture (Stabil + CLI)
+# UjiCoba — Keylogger + Screen Capture (Fix dexing)
 
 - Package: com.ujicoba
 - Label: UjiCoba
